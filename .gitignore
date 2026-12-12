@@ -1,0 +1,9 @@
+venv/
+.venv/
+deactivate/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+*.log
+.vscode/
